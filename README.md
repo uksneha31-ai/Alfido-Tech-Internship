@@ -1,6 +1,6 @@
 # Alfido Tech Machine Learning Internship
 
-Candidate ID: **BS/REG/128849**  
+
 College: **Panimalar Engineering College**  
 Graduation year: **2029**
 
