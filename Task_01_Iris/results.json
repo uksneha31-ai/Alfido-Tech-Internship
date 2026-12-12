@@ -1,0 +1,36 @@
+{
+  "task": "Iris Classification",
+  "dataset": "data/iris.csv",
+  "rows": 150,
+  "columns": 5,
+  "target": "species",
+  "best_model": "SVM (RBF)",
+  "best_params": {
+    "svc__C": "1",
+    "svc__gamma": "0.1"
+  },
+  "cv_accuracy": 0.975,
+  "test_accuracy": 0.9666666666666667,
+  "all_models_cv": {
+    "SVM (RBF)": 0.975,
+    "k-NN": 0.9666666666666668,
+    "Logistic Regression": 0.9666666666666668,
+    "Decision Tree": 0.9583333333333334
+  },
+  "all_models_test": {
+    "k-NN": 0.9333333333333333,
+    "Logistic Regression": 1.0,
+    "Decision Tree": 0.9666666666666667,
+    "SVM (RBF)": 0.9666666666666667
+  },
+  "n_train": 120,
+  "n_test": 30,
+  "duplicates": 3,
+  "missing": 0,
+  "versions": {
+    "python": "3.12.3",
+    "scikit-learn": "1.10.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  }
+}

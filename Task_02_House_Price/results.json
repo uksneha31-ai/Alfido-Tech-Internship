@@ -1,0 +1,64 @@
+{
+  "task": "House Price Prediction",
+  "dataset": "data/house_prices.csv",
+  "rows": 4600,
+  "columns": 18,
+  "target": "price",
+  "n_numeric": 12,
+  "n_categorical": 2,
+  "best_model": "Linear Regression",
+  "cv_table": {
+    "Linear Regression": {
+      "CV R2": 0.3791,
+      "CV RMSE": 292782.1651,
+      "CV MAE": 161364.7306
+    },
+    "Gradient Boosting": {
+      "CV R2": 0.2161,
+      "CV RMSE": 333383.7792,
+      "CV MAE": 159410.4697
+    },
+    "Random Forest": {
+      "CV R2": 0.199,
+      "CV RMSE": 336903.1788,
+      "CV MAE": 160268.3898
+    }
+  },
+  "test_table": {
+    "Gradient Boosting": {
+      "MAE": 193827.1672,
+      "RMSE": 1003375.6271,
+      "R2": 0.0128
+    },
+    "Random Forest": {
+      "MAE": 202239.8286,
+      "RMSE": 1005332.259,
+      "R2": 0.009
+    },
+    "Linear Regression": {
+      "MAE": 219879.3878,
+      "RMSE": 1133676.2439,
+      "R2": -0.2602
+    }
+  },
+  "test_r2": -0.26021124513128036,
+  "test_rmse": 1133676.2439442577,
+  "test_mae": 219879.3878471984,
+  "top_features": {
+    "bathrooms": 0.7626590063662955,
+    "bedrooms": 0.19353927434012036,
+    "view": 0.025995931118133385,
+    "condition": 0.014776497263230404,
+    "country": 0.0
+  },
+  "target_skew_raw": 24.790932561757078,
+  "target_skew_log": -7.556012995237197,
+  "n_train": 3680,
+  "n_test": 920,
+  "versions": {
+    "python": "3.12.3",
+    "scikit-learn": "1.10.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "task": "Titanic Survival Prediction",
+  "dataset": "data/titanic.csv",
+  "rows": 418,
+  "columns": 17,
+  "target": "Survived",
+  "best_model": "Logistic Regression",
+  "best_params": {
+    "model__C": "0.05"
+  },
+  "cv_accuracy": 1.0,
+  "test_accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "roc_auc": 1.0,
+  "baseline_accuracy": 0.6309523809523809,
+  "all_models_cv": {
+    "Logistic Regression": 1.0,
+    "Random Forest": 1.0,
+    "Gradient Boosting": 1.0
+  },
+  "all_models_test": {
+    "Logistic Regression": 1.0,
+    "Random Forest": 1.0,
+    "Gradient Boosting": 1.0
+  },
+  "top_features": {
+    "Sex": 0.325,
+    "Title": 0.11190476190476191,
+    "Pclass": 0.0,
+    "Age": 0.0,
+    "SibSp": 0.0
+  },
+  "n_train": 334,
+  "n_test": 84,
+  "missing_age": 86,
+  "missing_cabin": 327,
+  "missing_embarked": 0,
+  "versions": {
+    "python": "3.12.3",
+    "scikit-learn": "1.10.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  }
+}
